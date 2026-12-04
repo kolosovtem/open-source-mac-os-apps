@@ -19564,6 +19564,24 @@
     },
     {
       "categories" : [
+        "keyboard",
+        "menubar",
+        "utilities"
+      ],
+      "icon_url" : "https://raw.githubusercontent.com/kolosovtem/Switcher/main/Resources/AppIcon-1024.png",
+      "languages" : [
+        "swift"
+      ],
+      "official_site" : "",
+      "repo_url" : "https://github.com/kolosovtem/Switcher",
+      "screenshots" : [
+
+      ],
+      "short_description" : "Automatically fixes text typed in the wrong Russian/English keyboard layout, fully offline, an open-source Punto Switcher alternative.",
+      "title" : "Switcher RU/EN"
+    },
+    {
+      "categories" : [
         "other"
       ],
       "icon_url" : "https://raw.githubusercontent.com/s00d/switchshuttle/main/icons/128x128.png",
